@@ -18,7 +18,7 @@ I'm passionate about Data Analytics, Python Development and solving problems thr
 
 ### 🚀 Projects
 
-- Retail Sales Intelligence – In Progress
+- Amazon Sales Dashboards – done
 - Customer Churn Analysis – In Progress
 - Inventory Management API – In Progress
 
